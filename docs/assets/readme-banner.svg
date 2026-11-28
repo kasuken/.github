@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title description">
+  <title id="title">kasuken/.github</title>
+  <desc id="description">Four repositories connected to one shared foundation of community defaults and release workflows.</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#21334c" stroke-width="1"/>
+    </pattern>
+    <g id="repository">
+      <path d="M0 10 18 0H82V76L64 86H0Z" fill="#172c46" stroke="#7397bb" stroke-width="2"/>
+      <path d="M0 10H64L82 0M64 10V86" fill="none" stroke="#7397bb" stroke-width="2"/>
+      <path d="m23 32-10 10 10 10m19-20 10 10-10 10" fill="none" stroke="#e8f3ff" stroke-width="3" stroke-linecap="square" stroke-linejoin="miter"/>
+      <path d="M14 66H48" stroke="#7397bb" stroke-width="2"/>
+    </g>
+  </defs>
+  <path fill="#0c1b2e" d="M0 0H1200V360H0Z"/>
+  <path fill="url(#grid)" d="M608 0H1200V360H608Z"/>
+  <path d="M0 0H1200V360H0Z" fill="none" stroke="#7397bb" stroke-opacity=".45" stroke-width="2"/>
+  <path d="M64 76H112" stroke="#a7d4ff" stroke-width="6"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="60" y="185" fill="#f4f8ff" font-size="68" font-weight="700" letter-spacing="-3">kasuken/.github</text>
+    <text x="64" y="234" fill="#b8cce2" font-size="28">Shared by design.</text>
+  </g>
+  <g fill="none" stroke="#a7d4ff" stroke-width="3">
+    <path d="M737 162V194H785V236M847 138V236M957 162V194H909V236M1067 138V184H971V236"/>
+  </g>
+  <use href="#repository" x="696" y="76"/>
+  <use href="#repository" x="806" y="52"/>
+  <use href="#repository" x="916" y="76"/>
+  <use href="#repository" x="1026" y="52"/>
+  <path d="m678 262 30-18h374l30 18v32l-30 18H708l-30-18Z" fill="#204365" stroke="#7397bb" stroke-width="2"/>
+  <path d="m678 262 30 18h374l30-18" fill="none" stroke="#7397bb" stroke-width="2"/>
+  <path d="M708 280V312M1082 280V312" stroke="#7397bb" stroke-width="2"/>
+  <path d="m678 232 30-18h374l30 18v30l-30 18H708l-30-18Z" fill="#a7d4ff"/>
+  <path d="m678 232 30 18h374l30-18M708 250v30M1082 250v30" fill="none" stroke="#5c93c3" stroke-width="2"/>
+  <g fill="#0c1b2e">
+    <circle cx="736" cy="265" r="4"/>
+    <circle cx="752" cy="265" r="4"/>
+    <path d="M1016 262h42v6h-42Z"/>
+  </g>
+  <g fill="#f4f8ff" stroke="#0c1b2e" stroke-width="2">
+    <circle cx="785" cy="232" r="5"/>
+    <circle cx="847" cy="232" r="5"/>
+    <circle cx="909" cy="232" r="5"/>
+    <circle cx="971" cy="232" r="5"/>
+  </g>
+</svg>

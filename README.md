@@ -1,3 +1,5 @@
+![kasuken/.github: repositories connected to shared community defaults and release workflows](docs/assets/readme-banner.svg)
+
 # kasuken/.github
 
 Default community health files for all public repositories owned by [@kasuken](https://github.com/kasuken), including [Brainy](https://github.com/kasuken/Brainy), [LearnStack](https://github.com/kasuken/LearnStack), [Needly](https://github.com/kasuken/Needly) and [MoneyBrain](https://github.com/kasuken/MoneyBrain).
